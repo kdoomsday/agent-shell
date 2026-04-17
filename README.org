@@ -1,0 +1,37 @@
+#+TITLE: agent-shell layer
+# Document tags are separated with "|" char
+# The example below contains 2 tags: "layer" and "web service"
+# Avaliable tags are listed in <spacemacs_root>/.ci/spacedoc-cfg.edn
+# under ":spacetools.spacedoc.config/valid-tags" section.
+#+TAGS: layer|web service
+
+# The maximum height of the logo should be 200 pixels.
+[[img/agent-shell.png]]
+
+# TOC links should be GitHub style anchors.
+* Table of Contents                                        :TOC_4_gh:noexport:
+- [[#description][Description]]
+  - [[#features][Features:]]
+- [[#install][Install]]
+- [[#key-bindings][Key bindings]]
+
+* Description
+This layer adds support for ~agent-shell~ package.
+
+** Features:
+- Agent-shell package
+- Conveniency shortcuts
+
+* Install
+To use this configuration layer, add it to your =~/.spacemacs=. You will need to
+add =agent-shell= to the existing =dotspacemacs-configuration-layers= list in this
+file.
+
+* Key bindings
+
+| Key Binding   | Description                                    |
+|---------------+------------------------------------------------|
+| ~SPC $ a n~   | Start new agent shell                          |
+| ~SPC $ a s s~ | Dwim send region or error to shell             |
+| ~SPC $ a s f~ | Send file to shell                             |
+| ~SPC $ a s i~ | Paste clipboard image and insert it into shell |
