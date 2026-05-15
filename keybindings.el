@@ -22,6 +22,8 @@
 (spacemacs/declare-prefix "$a" "agent-shell")
 (spacemacs/declare-prefix "$as" "Send")
 (spacemacs/set-leader-keys
+  "$aa" 'agent-shell-toggle
+  "$ar" 'agent-shell
   "$an" 'agent-shell-new-shell
   "$asi" 'agent-shell-send-clipboard-image
   "$ass" 'agent-shell-send-dwim

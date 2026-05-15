@@ -31,6 +31,8 @@ file.
 
 | Key Binding   | Description                                    |
 |---------------+------------------------------------------------|
+| ~SPC $ a a~   | Toggle agent shell                             |
+| ~SPC $ a r~   | Start or reuse agent shell                     |
 | ~SPC $ a n~   | Start new agent shell                          |
 | ~SPC $ a s s~ | Dwim send region or error to shell             |
 | ~SPC $ a s f~ | Send file to shell                             |
