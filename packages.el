@@ -41,11 +41,13 @@
 ;;; Code:
 
 (defconst agent-shell-packages
-  '(agent-shell (recipe (use-package agent-shell
-                          :ensure t
-                          :ensure-system-package
-                          ;; Add agent installation configs here
-                          )))
+  '(
+    (agent-shell (recipe (use-package agent-shell
+                           :ensure t
+                           :ensure-system-package
+                           ;; Add agent installation configs here
+                           )))
+    )
   "The list of Lisp packages required by the agent-shell layer.
 
 Each entry is either:
