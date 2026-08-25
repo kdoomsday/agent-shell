@@ -25,6 +25,7 @@
   "$aa" 'agent-shell-toggle
   "$ar" 'agent-shell
   "$an" 'agent-shell-new-shell
+  "$aNo" 'agent-shell-opencode-start-agent
   "$asi" 'agent-shell-send-clipboard-image
   "$ass" 'agent-shell-send-dwim
   "$asf" 'agent-shell-send-current-file)
