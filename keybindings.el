@@ -1,4 +1,4 @@
-;;; keybindings.el --- agent-shell layer keybindings File for Spacemacs  -*- lexical-binding: nil; -*-
+;;; keybindings.el --- agent-shell layer keybindings File for Spacemacs  -*- lexical-binding: t; -*-
 ;;
 ;; Copyright (c) 2026 Eduardo Barrientos
 ;;
